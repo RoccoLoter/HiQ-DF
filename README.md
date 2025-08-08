@@ -8,8 +8,8 @@
 ## 📦 Installation
 Clone the repository and install required dependencies:
 ```bash
-git clone https://github.com/RoccoLoter/HiQDF.git
-cd HiQDF
+git clone https://github.com/RoccoLoter/HiQ-DF.git
+cd HiQ-DF
 pip install -e .
 ```
 
